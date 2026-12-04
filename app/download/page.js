@@ -247,14 +247,14 @@ npx expo start`}
             title="Know what you are getting."
           />
 
-          <div className="install-notes">
+          {/* <div className="install-notes">
             {ACCURACY_NOTES.map((note, index) => (
               <div className="install-note" key={note}>
                 <span>{String(index + 1).padStart(2, "0")}</span>
                 <p>{note}</p>
               </div>
             ))}
-          </div>
+          </div> */}
         </div>
       </section>
     </>
