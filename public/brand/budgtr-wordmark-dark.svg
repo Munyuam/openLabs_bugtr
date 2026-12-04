@@ -1,0 +1,10 @@
+<svg viewBox="0 0 900 260" xmlns="http://www.w3.org/2000/svg" font-family="Poppins, 'Segoe UI', sans-serif">
+
+    <path d="M121.00,56.90 L84.60,101.10 L84.60,151.80"
+          fill="none" stroke="#0F3D3E" stroke-width="13.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M84.60,111.50 C121.00,111.50 121.00,149.20 84.60,149.20"
+          fill="none" stroke="#0F3D3E" stroke-width="13.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="121.00" cy="56.90" r="9.75" fill="#D88A2F"/>
+    
+<text x="185" y="182" font-size="100" font-weight="600" fill="#0F3D3E" letter-spacing="-2">budgtr</text>
+</svg>
