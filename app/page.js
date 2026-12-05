@@ -1,46 +1,26 @@
 import ButtonLink from "@/components/ButtonLink";
 import FeatureCard from "@/components/FeatureCard";
 import { Icon } from "@/components/Icons";
-import { BrandMark } from "@/components/Logo";
 import {
   BudgetPhone,
   DashboardPhone,
   SavingsPhone,
 } from "@/components/Mockups";
 import SectionHeading from "@/components/SectionHeading";
-import { FEATURES, SITE, WORKFLOW } from "@/lib/site";
+import { FEATURES, WORKFLOW } from "@/lib/site";
 
 export const metadata = {
-  title: `Personal budgeting, made clear`,
+  title: "Personal budgeting, made clear",
   description:
-    "Meet Budgtr: a mobile-first budgeting app by OpenLabs for recording income and expenses, setting monthly category budgets, and tracking savings goals and investments in MWK.",
+    "Budgtr helps you record income and expenses, set monthly budgets, and track savings goals in MWK.",
   alternates: {
     canonical: "/",
   },
 };
 
-const structuredData = {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  name: "Budgtr",
-  applicationCategory: "FinanceApplication",
-  operatingSystem: "Android, iOS",
-  description: SITE.description,
-  author: {
-    "@type": "Organization",
-    name: "OpenLabs",
-  },
-  url: SITE.repo,
-};
-
 export default function HomePage() {
   return (
     <>
-      <script
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-        type="application/ld+json"
-      />
-
       <section className="hero">
         <div className="container hero__inner">
           <div className="hero__copy">
@@ -73,11 +53,11 @@ export default function HomePage() {
               </li>
               <li>
                 <Icon name="checkCircle" size={18} />
-                Android and iOS via Expo
+                Works on Android and iPhone
               </li>
               <li>
                 <Icon name="checkCircle" size={18} />
-                Source on GitHub
+                Simple monthly budgeting
               </li>
             </ul>
           </div>
@@ -144,9 +124,9 @@ export default function HomePage() {
         <div className="container">
           <div className="section-heading-row">
             <SectionHeading
-              description="No fake dashboards. These are the areas that exist in the current Budgtr source, including the ones still in progress."
+              description="See what you can do with Budgtr."
               eyebrow="What is inside"
-              title="Small app. Six useful jobs."
+              title="Simple tools for everyday money."
             />
             <ButtonLink href="/features" icon="arrowRight" variant="secondary">
               See all features
@@ -160,7 +140,6 @@ export default function HomePage() {
                 href={`/features#${feature.id}`}
                 icon={feature.icon}
                 key={feature.id}
-                status={feature.status}
                 title={feature.title}
               />
             ))}
@@ -196,8 +175,8 @@ export default function HomePage() {
                 Active and inactive budget toggles
               </li>
             </ul>
-            <ButtonLink href="/docs/creating-a-budget" icon="arrowRight">
-              How budgets work
+            <ButtonLink href="/features" icon="arrowRight">
+              See all features
             </ButtonLink>
           </div>
 
@@ -236,11 +215,11 @@ export default function HomePage() {
               </li>
             </ul>
             <ButtonLink
-              href="/docs/income-and-expenses"
+              href="/how-it-works"
               icon="arrowRight"
               variant="light"
             >
-              Read the usage guide
+              See how it works
             </ButtonLink>
           </div>
         </div>
@@ -253,15 +232,14 @@ export default function HomePage() {
               <Icon name="chart" size={26} />
             </span>
             <div>
-              <p className="eyebrow">In progress</p>
-              <h2>A month-end view is being built.</h2>
+              <p className="eyebrow">Monthly review</p>
+              <h2>See how your month is going.</h2>
               <p>
-                The current source opens a placeholder in the analysis tab. The
-                working month summaries live on the dashboard and transactions
-                screens today.
+                Review your month from the dashboard, Activity, Budget, and
+                Savings screens.
               </p>
-              <ButtonLink href="/docs/reports-and-insights" icon="arrowRight" variant="secondary">
-                Read the honest status
+              <ButtonLink href="/how-it-works" icon="arrowRight" variant="secondary">
+                How it works
               </ButtonLink>
             </div>
           </div>
@@ -271,21 +249,21 @@ export default function HomePage() {
               <Icon name="calendar" size={20} />
               <span>
                 <strong>Monthly totals</strong>
-                <small>Income and expenses, filtered by month</small>
+                <small>Income and expenses for the month you choose</small>
               </span>
             </div>
             <div className="mini-stat">
               <Icon name="pie" size={20} />
               <span>
                 <strong>Category spend</strong>
-                <small>Compared with each active budget</small>
+                <small>See how each budget is doing</small>
               </span>
             </div>
             <div className="mini-stat">
-              <Icon name="clock" size={20} />
+              <Icon name="target" size={20} />
               <span>
-                <strong>Analysis screen</strong>
-                <small>Shows the month-end message for now</small>
+                <strong>Savings progress</strong>
+                <small>Track how close you are to each goal</small>
               </span>
             </div>
           </div>
@@ -297,45 +275,16 @@ export default function HomePage() {
           <div>
             <p className="eyebrow">Get the app</p>
             <h2>Start with Budgtr.</h2>
-            <p>
-              The source is public. Prebuilt installers are not published yet,
-              so the download page explains the current options without pretend
-              buttons.
-            </p>
+            <p>Download Budgtr and start tracking your money with confidence.</p>
           </div>
           <div className="download-band__actions">
             <ButtonLink href="/download" icon="download" size="lg">
               Download Budgtr
             </ButtonLink>
-            <ButtonLink
-              external
-              href={SITE.releases}
-              icon="external"
-              size="lg"
-              variant="secondary"
-            >
-              GitHub releases
+            <ButtonLink href="/how-it-works" icon="arrowRight" size="lg" variant="secondary">
+              How it works
             </ButtonLink>
           </div>
-        </div>
-      </section>
-
-      <section className="section section--about-strip">
-        <div className="container about-strip">
-          <div className="about-strip__mark">
-            <BrandMark size={72} />
-          </div>
-          <div>
-            <p className="eyebrow">OpenLabs</p>
-            <h2>Built in the open by OpenLabs.</h2>
-            <p>
-              OpenLabs is the creator of Budgtr. The app is built with Expo,
-              React Native, and Supabase, and the source lives on GitHub.
-            </p>
-          </div>
-          <ButtonLink href="/about" icon="arrowRight" variant="secondary">
-            About OpenLabs
-          </ButtonLink>
         </div>
       </section>
     </>

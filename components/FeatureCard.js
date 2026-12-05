@@ -5,7 +5,6 @@ export default function FeatureCard({
   icon,
   title,
   description,
-  status,
   href,
   id,
   accent = "teal",
@@ -18,7 +17,6 @@ export default function FeatureCard({
       <div className="feature-card__body">
         <div className="feature-card__heading">
           <h3>{title}</h3>
-          {status ? <span className="status-dot">{status}</span> : null}
         </div>
         <p>{description}</p>
       </div>

@@ -35,7 +35,6 @@ export default function Logo({ theme = "dark", compact = false, size = 38 }) {
       <BrandMark size={size} />
       <span className="brand__text">
         <span className="brand__name">budgtr</span>
-        {!compact && <span className="brand__by">by OpenLabs</span>}
       </span>
     </span>
   );

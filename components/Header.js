@@ -33,7 +33,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="container site-header__inner">
-        <Link aria-label={`${SITE.product} by ${SITE.company} home`} className="site-header__brand" href="/">
+        <Link aria-label={`${SITE.product} home`} className="site-header__brand" href="/">
           <Logo />
         </Link>
 
