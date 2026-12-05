@@ -13,6 +13,7 @@ import {
 } from "@/components/Mockups";
 import PageHero from "@/components/PageHero";
 import SectionHeading from "@/components/SectionHeading";
+import { DOWNLOADS } from "@/lib/site";
 
 export const metadata = {
   title: "How it works",
@@ -162,7 +163,12 @@ export default function HowItWorksPage() {
         eyebrow="How it works"
         lead="A simple monthly routine: record what happens, plan your spending, and review your progress."
         title="How to use Budgtr."
-        primary={{ href: "/download", label: "Download Budgtr", icon: "download" }}
+        primary={{
+          href: DOWNLOADS.android.url,
+          label: "Download Budgtr",
+          icon: "download",
+          external: true,
+        }}
         secondary={{
           href: "/features",
           label: "See features",
@@ -239,10 +245,10 @@ export default function HowItWorksPage() {
               <p className="eyebrow">Ready to start?</p>
               <h2>Check the download page.</h2>
               <p>
-                See the latest availability for Android and iPhone.
+                Get the official Android APK from the GitHub release page.
               </p>
             </div>
-            <ButtonLink href="/download" icon="download" size="lg">
+            <ButtonLink href={DOWNLOADS.android.url} icon="download" size="lg" external>
               Download Budgtr
             </ButtonLink>
           </div>

@@ -1,13 +1,14 @@
 import ButtonLink from "@/components/ButtonLink";
 import Callout from "@/components/Callout";
+import DownloadCount from "@/components/DownloadCount";
 import { Icon } from "@/components/Icons";
 import PageHero from "@/components/PageHero";
 import SectionHeading from "@/components/SectionHeading";
-import { PLATFORMS } from "@/lib/site";
+import { DOWNLOADS, PLATFORMS } from "@/lib/site";
 
 export const metadata = {
   title: "Download",
-  description: "Check Budgtr download availability for Android and iPhone.",
+  description: "Download the Budgtr Android APK from the official GitHub release.",
   alternates: {
     canonical: "/download",
   },
@@ -19,31 +20,38 @@ export default function DownloadPage() {
       <PageHero
         compact
         eyebrow="Download"
-        lead="Choose your device and get started with Budgtr."
+        lead="Download Budgtr for Android from the official GitHub release."
         title="Get Budgtr."
       >
         <div className="download-status-card">
           <div className="download-status-card__head">
             <span className="status-dot status-dot--live">
               <Icon name="checkCircle" size={16} />
-              For Android and iPhone
+              Official release
             </span>
+            <span className="download-status-card__version">{DOWNLOADS.android.version}</span>
           </div>
           <div className="download-status-card__row">
             <span>Android</span>
             <strong>Available</strong>
           </div>
           <div className="download-status-card__row">
-            <span>iPhone</span>
-            <strong>Available</strong>
+            <span>Downloads</span>
+            <strong className="download-status-card__count">
+              <DownloadCount />
+            </strong>
           </div>
+          <a className="text-link" href={DOWNLOADS.android.releaseUrl} rel="noreferrer noopener" target="_blank">
+            View release on GitHub
+            <Icon name="arrowRight" size={16} />
+          </a>
         </div>
       </PageHero>
 
       <section className="section section--tight">
         <div className="container">
           <Callout title="Before you start" type="note">
-            When Budgtr is available, download it only from the official option shown on this page.
+            Download Budgtr only from the official GitHub release linked on this page.
           </Callout>
 
           <div className="platform-grid">
@@ -53,12 +61,30 @@ export default function DownloadPage() {
                   <span className="platform-card__icon">
                     <Icon name={platform.icon} size={26} />
                   </span>
-                  <span className="status-dot status-dot--progress">
+                  <span className={`status-dot ${platform.status === "Available" ? "status-dot--live" : "status-dot--progress"}`}>
                     {platform.status}
                   </span>
                 </div>
                 <h2>{platform.name}</h2>
                 <p>{platform.detail}</p>
+                {platform.href ? (
+                  <div className="platform-card__actions">
+                    <ButtonLink href={platform.href} icon="download" external>
+                      {platform.actionLabel}
+                    </ButtonLink>
+                    {platform.secondaryHref ? (
+                      <a
+                        className="text-link"
+                        href={platform.secondaryHref}
+                        rel="noreferrer noopener"
+                        target="_blank"
+                      >
+                        {platform.secondaryLabel}
+                        <Icon name="arrowRight" size={16} />
+                      </a>
+                    ) : null}
+                  </div>
+                ) : null}
               </article>
             ))}
           </div>

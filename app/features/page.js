@@ -3,7 +3,7 @@ import FeatureCard from "@/components/FeatureCard";
 import { Icon } from "@/components/Icons";
 import PageHero from "@/components/PageHero";
 import SectionHeading from "@/components/SectionHeading";
-import { FEATURES } from "@/lib/site";
+import { DOWNLOADS, FEATURES } from "@/lib/site";
 
 export const metadata = {
   title: "Features",
@@ -109,7 +109,7 @@ export default function FeaturesPage() {
             <p>Download Budgtr and start tracking your money with confidence.</p>
           </div>
           <div className="download-band__actions">
-            <ButtonLink href="/download" icon="download" size="lg">
+            <ButtonLink href={DOWNLOADS.android.url} icon="download" size="lg" external>
               Download Budgtr
             </ButtonLink>
             <ButtonLink href="/how-it-works" icon="arrowRight" size="lg" variant="secondary">

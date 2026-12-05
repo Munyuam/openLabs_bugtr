@@ -7,7 +7,7 @@ import {
   SavingsPhone,
 } from "@/components/Mockups";
 import SectionHeading from "@/components/SectionHeading";
-import { FEATURES, WORKFLOW } from "@/lib/site";
+import { DOWNLOADS, FEATURES, WORKFLOW } from "@/lib/site";
 
 export const metadata = {
   title: "Personal budgeting, made clear",
@@ -33,7 +33,7 @@ export default function HomePage() {
               investments in one place.
             </p>
             <div className="button-row">
-              <ButtonLink href="/download" icon="download" size="lg">
+              <ButtonLink href={DOWNLOADS.android.url} icon="download" size="lg" external>
                 Download Budgtr
               </ButtonLink>
               <ButtonLink
@@ -53,7 +53,7 @@ export default function HomePage() {
               </li>
               <li>
                 <Icon name="checkCircle" size={18} />
-                Works on Android and iPhone
+                Android available now
               </li>
               <li>
                 <Icon name="checkCircle" size={18} />
@@ -278,7 +278,7 @@ export default function HomePage() {
             <p>Download Budgtr and start tracking your money with confidence.</p>
           </div>
           <div className="download-band__actions">
-            <ButtonLink href="/download" icon="download" size="lg">
+            <ButtonLink href={DOWNLOADS.android.url} icon="download" size="lg" external>
               Download Budgtr
             </ButtonLink>
             <ButtonLink href="/how-it-works" icon="arrowRight" size="lg" variant="secondary">

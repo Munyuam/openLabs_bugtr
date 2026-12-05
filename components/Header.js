@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { NAV_LINKS, SITE } from "@/lib/site";
+import { DOWNLOADS, NAV_LINKS, SITE } from "@/lib/site";
 import ButtonLink from "./ButtonLink";
 import { Icon } from "./Icons";
 import Logo from "./Logo";
@@ -51,7 +51,7 @@ export default function Header() {
         </nav>
 
         <div className="site-header__actions">
-          <ButtonLink href="/download" icon="download" size="sm">
+          <ButtonLink href={DOWNLOADS.android.url} icon="download" size="sm" external>
             Download Budgtr
           </ButtonLink>
           <button
@@ -83,7 +83,7 @@ export default function Header() {
               <Icon name="chevronRight" size={18} />
             </Link>
           ))}
-          <ButtonLink href="/download" icon="download" size="lg">
+          <ButtonLink href={DOWNLOADS.android.url} icon="download" size="lg" external>
             Download Budgtr
           </ButtonLink>
         </nav>
