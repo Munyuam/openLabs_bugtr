@@ -35,7 +35,7 @@ export default function Footer() {
       </div>
 
       <div className="container footer__bottom">
-        <p>© {new Date().getFullYear()} {SITE.product}. Amounts are shown in MWK.</p>
+        <p>© {new Date().getFullYear()} {SITE.product}.</p>
       </div>
     </footer>
   );
