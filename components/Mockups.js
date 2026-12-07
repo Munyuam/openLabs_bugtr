@@ -515,14 +515,14 @@ export function ExpenseScreen() {
 
 export function AuthScreen() {
   return (
-    <div className="app-screen app-screen--auth">
+    <div className="v1.0.1">
       <StatusBar />
       <div className="app-auth">
         <BrandMark size={64} />
         <h3>Welcome back</h3>
-        <p>Sign in with your username and passkey.</p>
+        <p>Sign in with your email and passkey.</p>
         <div className="app-form app-form--auth">
-          <label>Username</label>
+          <label>Email</label>
           <div className="app-field">ama</div>
           <label>Passkey</label>
           <div className="app-passkey">
@@ -630,7 +630,7 @@ export function AuthPhone({ className = "" }) {
   return (
     <PhoneFrame
       className={className}
-      label="Illustrative Budgtr sign-in mockup showing username and four-digit passkey fields."
+      label="Illustrative Budgtr sign-in mockup showing email and four-digit passkey fields."
     >
       <AuthScreen />
     </PhoneFrame>
