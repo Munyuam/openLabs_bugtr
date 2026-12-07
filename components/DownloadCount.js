@@ -3,8 +3,8 @@
 import { useEffect, useState } from "react";
 
 const RELEASE_API =
-  "https://api.github.com/repos/Munyuam/openLabs_bugtr/releases/tags/v1.0.1";
-
+  "https://api.github.com/repos/Munyuam/openLabs_bugtr/releases/tags/v1.x.x";
+  
 export default function DownloadCount({ className = "" }) {
   const [count, setCount] = useState(null);
 
