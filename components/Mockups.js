@@ -283,7 +283,7 @@ export function SavingsScreen() {
       <div className="app-title-row">
         <span>
           <small>Plan ahead</small>
-          <strong>Savings &amp; investments</strong>
+          <strong>Savings goals</strong>
         </span>
         <span className="app-round-button">
           <Icon name="plus" size={18} />
@@ -300,10 +300,10 @@ export function SavingsScreen() {
         </div>
         <div>
           <span className="app-savings-summary__icon app-savings-summary__icon--violet">
-            <Icon name="trend" size={16} />
+            <Icon name="target" size={16} />
           </span>
-          <small>Invested</small>
-          <strong className="is-violet">MWK 75,000</strong>
+          <small>Active goals</small>
+          <strong className="is-violet">2 goals</strong>
         </div>
       </div>
 
@@ -352,22 +352,22 @@ export function SavingsScreen() {
         </div>
       </div>
 
-      <div className="app-section-title">
-        <strong>Investments</strong>
-        <span>Add</span>
-      </div>
-
-      <div className="app-investment">
-        <span>
-          <b className="app-investment__icon">
-            <Icon name="trend" size={16} />
-          </b>
+      <div className="app-goal app-goal--compact">
+        <div className="app-goal__top">
           <span>
-            <strong>Shares</strong>
-            <small>12 Oct 2026</small>
+            <b className="app-goal__icon">
+              <Icon name="wallet" size={17} />
+            </b>
+            <span>
+              <strong>School Fees</strong>
+              <small>Due 10 Aug 2027</small>
+            </span>
           </span>
-        </span>
-        <strong>MWK 40,000</strong>
+          <b>28%</b>
+        </div>
+        <div className="app-progress">
+          <i className="app-progress__fill" style={{ width: "28%" }} />
+        </div>
       </div>
 
       <TabBar active="savings" />
@@ -452,26 +452,55 @@ export function AnalysisScreen() {
       <StatusBar />
       <div className="app-title-row">
         <span>
-          <small>Insights</small>
-          <strong>Spending analysis</strong>
+          <small>This month</small>
+          <strong>Monthly review</strong>
         </span>
       </div>
-      <div className="app-analysis">
-        <span className="app-analysis__icon">
-          <Icon name="clock" size={32} />
-        </span>
-        <strong>Oops!</strong>
-        <p>Wait until month end to view your spending analysis.</p>
-      </div>
-      <div className="app-analysis-preview">
-        <small>Category breakdown appears here</small>
+      <div className="app-summary">
         <span>
-          <i style={{ width: "72%" }} />
-          <i style={{ width: "44%" }} />
-          <i style={{ width: "28%" }} />
+          <Icon name="arrowDown" size={16} />
+          <small>Income</small>
+          <strong className="is-green">620,000</strong>
+        </span>
+        <span>
+          <Icon name="arrowUp" size={16} />
+          <small>Expenses</small>
+          <strong className="is-coral">233,500</strong>
         </span>
       </div>
-      <TabBar active="home" />
+      <div className="app-section-title">
+        <strong>Top categories</strong>
+      </div>
+      <div className="app-budget-list">
+        <BudgetRow
+          color="#FF9800"
+          icon="wallet"
+          limit="100,000"
+          name="Food &amp; Dining"
+          percent={72}
+          spent="72,000"
+          tone="warning"
+        />
+        <BudgetRow
+          color="#2196F3"
+          icon="trend"
+          limit="100,000"
+          name="Transportation"
+          percent={44}
+          spent="44,000"
+          tone="teal"
+        />
+        <BudgetRow
+          color="#9C27B0"
+          icon="cloud"
+          limit="30,000"
+          name="Utilities"
+          percent={92}
+          spent="27,500"
+          tone="danger"
+        />
+      </div>
+      <TabBar active="budget" />
     </div>
   );
 }
@@ -515,7 +544,7 @@ export function ExpenseScreen() {
 
 export function AuthScreen() {
   return (
-    <div className="v1.0.1">
+    <div className="app-screen app-screen--auth">
       <StatusBar />
       <div className="app-auth">
         <BrandMark size={64} />
@@ -533,7 +562,7 @@ export function AuthScreen() {
           </div>
         </div>
         <span className="app-save">Sign in</span>
-        <span className="app-auth__link">Create a new account</span>
+        <span className="app-auth__link">Forgot passkey?</span>
       </div>
     </div>
   );

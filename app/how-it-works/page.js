@@ -18,7 +18,7 @@ import { DOWNLOADS } from "@/lib/site";
 export const metadata = {
   title: "How it works",
   description:
-    "Learn how to use Budgtr: create an account, record income and expenses, set budgets, track savings, and review your month.",
+    "Learn how to use Budgtr: set up your account, manage multiple accounts, record income and expenses, set budgets, and review your month.",
   alternates: {
     canonical: "/how-it-works",
   },
@@ -34,20 +34,20 @@ const STEPS = [
     points: [
       "Choose a username and email.",
       "Create a 4-digit passkey.",
-      "Keep your passkey safe. There is no password reset.",
+      "Forgot your passkey? Recover it using your email.",
     ],
     visual: "setup",
   },
   {
     number: "02",
-    kicker: "Open",
-    title: "Start on the dashboard.",
+    kicker: "Organize",
+    title: "Add your accounts.",
     body:
-      "The dashboard shows your total balance, income and expenses, quick actions, and your five most recent transactions.",
+      "Create separate accounts for cash, bank, or wallet money. Pick which account you want to see on your dashboard.",
     points: [
-      "See your balance at a glance.",
-      "Use quick actions to add records.",
-      "Check your latest transactions.",
+      "Keep money separated by account.",
+      "See a balance for each account.",
+      "Choose the account shown on your dashboard.",
     ],
     visual: "dashboard",
   },
@@ -56,11 +56,11 @@ const STEPS = [
     kicker: "Record",
     title: "Add income and expenses.",
     body:
-      "Enter the amount, choose a category, and add an optional note. Your transaction is saved and appears in Activity.",
+      "Enter the amount, choose an account and category, and add an optional note. Your transaction appears in Activity.",
     points: [
+      "Record entries against a specific account.",
       "Amounts are shown in MWK.",
-      "Choose a category for each entry.",
-      "Check the details before saving your entry.",
+      "Filter Activity by account when reviewing.",
     ],
     visual: "record",
   },
@@ -80,13 +80,13 @@ const STEPS = [
   {
     number: "05",
     kicker: "Save",
-    title: "Track savings and investments.",
+    title: "Track savings goals.",
     body:
-      "Create a savings goal with a target amount and date. You can also keep a simple record of investments.",
+      "Create a savings goal with a target amount and date, then update the amount saved as you make progress.",
     points: [
+      "Set a target amount and date.",
       "Update the amount you have saved.",
       "See progress towards your goal.",
-      "Keep investment records in one place.",
     ],
     visual: "savings",
   },
@@ -95,11 +95,11 @@ const STEPS = [
     kicker: "Review",
     title: "Review your month.",
     body:
-      "Use the dashboard, Activity, Budget, and Savings screens to see how your month is going.",
+      "Use the dashboard, Activity, Budget, and Savings screens to see how your money is doing across your accounts.",
     points: [
       "Check monthly totals in Activity.",
-      "See category spending in Budget.",
-      "See your savings progress on the Savings screen.",
+      "Filter transactions by account.",
+      "Get future improvements through in-app updates.",
     ],
     visual: "analysis",
   },
@@ -161,7 +161,7 @@ export default function HowItWorksPage() {
       <PageHero
         compact
         eyebrow="How it works"
-        lead="A simple monthly routine: record what happens, plan your spending, and review your progress."
+        lead="A simple routine: set up your accounts, record what happens, plan your spending, and review your progress."
         title="How to use Budgtr."
         primary={{
           href: DOWNLOADS.android.url,
@@ -185,18 +185,18 @@ export default function HowItWorksPage() {
             </span>
             <i />
             <span>
+              <Icon name="wallet" size={20} />
+              Accounts
+            </span>
+            <i />
+            <span>
               <Icon name="plus" size={20} />
               Record
             </span>
             <i />
             <span>
               <Icon name="pie" size={20} />
-              Budget
-            </span>
-            <i />
-            <span>
-              <Icon name="target" size={20} />
-              Save
+              Plan
             </span>
             <i />
             <span>
@@ -235,8 +235,8 @@ export default function HowItWorksPage() {
             <Callout title="You need an internet connection" type="note">
               Budgtr needs an internet connection to load and save your records.
             </Callout>
-            <Callout title="Review your month anytime" type="note">
-              Use the dashboard, Activity, Budget, and Savings screens to see how your month is going.
+            <Callout title="Forgot your passkey?" type="tip">
+              You can recover access using the email on your account from the sign-in screen.
             </Callout>
           </div>
 

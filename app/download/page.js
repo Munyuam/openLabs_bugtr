@@ -8,7 +8,7 @@ import { DOWNLOADS, PLATFORMS } from "@/lib/site";
 
 export const metadata = {
   title: "Download",
-  description: "Download the Budgtr Android APK from the official GitHub release.",
+  description: "Download the latest Budgtr Android APK from the official GitHub release.",
   alternates: {
     canonical: "/download",
   },
@@ -20,7 +20,7 @@ export default function DownloadPage() {
       <PageHero
         compact
         eyebrow="Download"
-        lead="Download Budgtr for Android from the official GitHub release."
+        lead="Download the latest Budgtr for Android from the official GitHub release."
         title="Get Budgtr."
       >
         <div className="download-status-card">
@@ -50,9 +50,10 @@ export default function DownloadPage() {
 
       <section className="section section--tight">
         <div className="container">
-          <Callout title="Before you start" type="note">
-            Download Budgtr only from the official GitHub release linked on this page.
+          <Callout title="What’s new in v1.0.2" type="tip">
+            Multiple accounts with their own balances, account filters, passkey recovery by email, a cleaner profile menu, and automatic in-app updates.
           </Callout>
+  
 
           <div className="platform-grid">
             {PLATFORMS.map((platform) => (
