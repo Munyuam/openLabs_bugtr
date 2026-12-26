@@ -59,6 +59,7 @@ export default function HomePage() {
       <section className="section section--tinted">
         <div className="container">
           <SectionHeading
+            align="center"
             description="A simple routine to stay on top of your money."
             eyebrow="How it works"
             title="A simple monthly loop."
@@ -75,32 +76,6 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container">
-          <div className="section-heading-row">
-            <SectionHeading
-              description="The essentials, made clear."
-              eyebrow="Features"
-              title="Made for everyday money."
-            />
-            <ButtonLink href="/features" icon="arrowRight" variant="secondary">
-              See all features
-            </ButtonLink>
-          </div>
-          <div className="feature-tiles">
-            {FEATURES.slice(0, 3).map((feature) => (
-              <FeatureTile
-                description={feature.description}
-                icon={feature.icon}
-                key={feature.id}
-                scene={feature.scene}
-                title={feature.title}
-              />
-            ))}
-          </div>
         </div>
       </section>
 

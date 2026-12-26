@@ -50,7 +50,7 @@ export default function DownloadPage() {
 
       <section className="section section--tight">
         <div className="container">
-          <Callout title="What’s new in v1.0.2" type="tip">
+          <Callout title="What’s new in v1.0.4" type="tip">
             Multiple accounts with their own balances, account filters, passkey recovery by email, a cleaner profile menu, and automatic in-app updates.
           </Callout>
   
